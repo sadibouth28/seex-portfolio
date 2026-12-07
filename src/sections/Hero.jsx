@@ -19,7 +19,7 @@ export default function Hero() {
           transition={{ duration: 0.7 }}
         >
           <span className="eyebrow hero-eyebrow">
-            <span className="status-dot" /> PORTFOLIO — 2026
+            <span className="status-dot" /> PORTFOLIO | 2026
           </span>
           <p className="hero-kicker">STRATÉGIE · MARKETING · MANAGEMENT</p>
           <h1>Cheikh Sadibou <span>Thiam.</span></h1>

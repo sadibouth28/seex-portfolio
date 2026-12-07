@@ -5,8 +5,8 @@ import {
 
 export const experiences = [
   {
-    period: "OCTOBRE — NOVEMBRE 2026",
-    role: "Team Leader EVS — Service événementiel",
+    period: "OCTOBRE - NOVEMBRE 2026",
+    role: "Team Leader EVS - Service événementiel",
     organization: "JOJ Dakar 2026",
     category: "Coordination événementielle",
     description: "Encadrement et coordination des volontaires événementiels sur les différentes zones de déploiement.",
@@ -17,9 +17,9 @@ export const experiences = [
     ]
   },
   {
-    period: "AVRIL — AOÛT 2026",
+    period: "AVRIL - AOÛT 2026",
     role: "Chargé de Business Développement & Marketing digital",
-    organization: "IAS — Pass’Koncours.AI",
+    organization: "IAS - Pass’Koncours.AI",
     category: "Marketing & développement commercial",
     description: "Participation au développement commercial et au déploiement de la présence digitale de la plateforme.",
     missions: [
@@ -31,7 +31,7 @@ export const experiences = [
     ]
   },
   {
-    period: "JUIN — OCTOBRE 2025",
+    period: "JUIN - OCTOBRE 2025",
     role: "Community Manager",
     organization: "Tabax Gui",
     category: "Communication digitale",
@@ -43,7 +43,7 @@ export const experiences = [
     ]
   },
   {
-    period: "SEPTEMBRE — NOVEMBRE 2024",
+    period: "SEPTEMBRE - NOVEMBRE 2024",
     role: "Stagiaire en Community Management",
     organization: "Groupe CCI Afrique",
     category: "Stage",
@@ -58,11 +58,11 @@ export const experiences = [
 ];
 
 export const education = [
-  { period: "2025 — EN COURS", title: "Master 2 — Management des Organisations", school: "École Supérieure Polytech de Diamniadio — UAM", status: "En cours" },
-  { period: "2022 — 2024", title: "Licence — Management des Organisations", school: "École Supérieure Polytech de Diamniadio — UAM" },
-  { period: "2025", title: "Certification — Intelligence artificielle", school: "Force N" },
-  { period: "2025", title: "Certification — Marketing digital", school: "Force N" },
-  { period: "2020 — 2021", title: "Baccalauréat L2 — Sciences sociales et humaines", school: "Lycée Malick Sy — Thiès" }
+  { period: "2025 - EN COURS", title: "Master 2 - Management des Organisations", school: "École Supérieure Polytech de Diamniadio - UAM", status: "En cours" },
+  { period: "2022 - 2024", title: "Licence - Management des Organisations", school: "École Supérieure Polytech de Diamniadio - UAM" },
+  { period: "2025", title: "Certification - Intelligence artificielle", school: "Force N" },
+  { period: "2025", title: "Certification - Marketing digital", school: "Force N" },
+  { period: "2020 - 2021", title: "Baccalauréat L2 - Sciences sociales et humaines", school: "Lycée Malick Sy - Thiès" }
 ];
 
 export const skillGroups = [
@@ -85,11 +85,11 @@ export const skillGroups = [
 ];
 
 export const commitments = [
-  { icon: Users, title: "Vice-président", organization: "Réseau des Économistes et Gestionnaires — UAM", detail: "Responsabilité actuelle" },
-  { icon: GraduationCap, title: "Président de la commission pédagogique", organization: "Réseau des Économistes et Gestionnaires — UAM", detail: "Deux années de responsabilité" },
+  { icon: Users, title: "Vice-président", organization: "Réseau des Économistes et Gestionnaires - UAM", detail: "Responsabilité actuelle" },
+  { icon: GraduationCap, title: "Président de la commission pédagogique", organization: "Réseau des Économistes et Gestionnaires - UAM", detail: "Deux années de responsabilité" },
   { icon: HeartHandshake, title: "Volontaire des Nations Unies", organization: "Programme des Volontaires des Nations Unies", detail: "Engagement volontaire" },
   { icon: Trophy, title: "Team Leader EVS", organization: "Jeux Olympiques de la Jeunesse Dakar 2026", detail: "Service événementiel" },
-  { icon: MessageCircle, title: "Conseiller de la cellule de communication", organization: "Bureau des étudiants de MIC — UVS de Thiès", detail: "Engagement étudiant" }
+  { icon: MessageCircle, title: "Conseiller de la cellule de communication", organization: "Bureau des étudiants de MIC - UVS de Thiès", detail: "Engagement étudiant" }
 ];
 
 export const interests = [
